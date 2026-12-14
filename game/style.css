@@ -1,0 +1,20 @@
+/* Brasswind Tactics — page shell. The game itself is one canvas stage. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  background: #10182b radial-gradient(1200px 700px at 50% 18%, #2b3d63 0%, #10182b 62%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  min-height: 100vh; display: grid; place-items: center; padding: 10px;
+}
+#board {
+  width: min(1280px, 100vw - 20px, calc((100vh - 20px) * 1.6));
+  aspect-ratio: 1280 / 800; height: auto; display: block;
+  border-radius: 14px; outline: none; cursor: pointer;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55), 0 0 0 3px #8a6a33, 0 0 0 6px #2a1f10;
+  background: #87b5d9;
+}
+#board:focus-visible { box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 3px #ffd97a, 0 0 0 7px #2a1f10; }
+#fallback { display: none; color: #f3e5c3; text-align: center; }
+noscript + #fallback { display: block; }
